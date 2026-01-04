@@ -1,0 +1,581 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "name": "Administrador Principal",
+      "email": "admin@cfe.com",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "username": "operador1",
+      "name": "José García Martínez",
+      "email": "operador1@cfe.com",
+      "role": "operator",
+      "isActive": true,
+      "createdAt": "2024-02-20T14:30:00.000Z",
+      "updatedAt": "2024-02-20T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "username": "operador2",
+      "name": "Patricia López Ruiz",
+      "email": "operador2@cfe.com",
+      "role": "operator",
+      "isActive": false,
+      "createdAt": "2024-03-10T09:15:00.000Z",
+      "updatedAt": "2024-03-10T09:15:00.000Z"
+    },
+    {
+      "id": "4",
+      "username": "supervisor",
+      "name": "Roberto Hernández Silva",
+      "email": "supervisor@cfe.com",
+      "role": "admin",
+      "isActive": false,
+      "createdAt": "2024-04-05T11:20:00.000Z",
+      "updatedAt": "2024-04-05T11:20:00.000Z"
+    },
+    {
+      "id": "5",
+      "username": "operador3",
+      "name": "Carmen Díaz Torres",
+      "email": "operador3@cfe.com",
+      "role": "operator",
+      "isActive": true,
+      "createdAt": "2024-05-12T16:45:00.000Z",
+      "updatedAt": "2024-05-12T16:45:00.000Z"
+    }
+  ],
+  "collaborators": [
+    {
+      "id": "1",
+      "nombre": "Juan Carlos",
+      "apellidos": "Pérez García",
+      "rpe": "RPE001234",
+      "rtt": null,
+      "areaId": "1",
+      "adscripcionId": "1",
+      "puestoId": "1",
+      "tipoContrato": "base",
+      "rfc": "PEGJ850101ABC",
+      "curp": "PEGJ850101HDFRRN01",
+      "imss": "12345678901",
+      "isActive": true,
+      "createdAt": "2024-01-10T08:00:00.000Z",
+      "updatedAt": "2024-01-10T08:00:00.000Z",
+      "createdBy": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "María Elena",
+      "apellidos": "González López",
+      "rpe": "RPE002345",
+      "rtt": null,
+      "areaId": "2",
+      "adscripcionId": "3",
+      "puestoId": "2",
+      "tipoContrato": "confianza",
+      "rfc": "GOLM900215XYZ",
+      "curp": "GOLM900215MDFRRN02",
+      "imss": "23456789012",
+      "isActive": true,
+      "createdAt": "2024-01-12T10:30:00.000Z",
+      "updatedAt": "2024-01-12T10:30:00.000Z",
+      "createdBy": "1"
+    },
+    {
+      "id": "3",
+      "nombre": "Carlos Alberto",
+      "apellidos": "Ramírez Torres",
+      "rpe": "RPE003456",
+      "rtt": "RTT001",
+      "areaId": "3",
+      "adscripcionId": "5",
+      "puestoId": "3",
+      "tipoContrato": "eventual",
+      "rfc": "RATC880520DEF",
+      "curp": "RATC880520HDFRRN03",
+      "imss": "34567890123",
+      "isActive": true,
+      "createdAt": "2024-02-05T09:15:00.000Z",
+      "updatedAt": "2024-02-05T09:15:00.000Z",
+      "createdBy": "2"
+    },
+    {
+      "id": "4",
+      "nombre": "Ana Patricia",
+      "apellidos": "Martínez Silva",
+      "rpe": "RPE004567",
+      "rtt": null,
+      "areaId": "1",
+      "adscripcionId": "2",
+      "puestoId": "4",
+      "tipoContrato": "base",
+      "rfc": "MASA920310GHI",
+      "curp": "MASA920310MDFRRN04",
+      "imss": "45678901234",
+      "isActive": true,
+      "createdAt": "2024-02-10T14:20:00.000Z",
+      "updatedAt": "2024-02-10T14:20:00.000Z",
+      "createdBy": "2"
+    },
+    {
+      "id": "5",
+      "nombre": "Roberto",
+      "apellidos": "Hernández Ruiz",
+      "rpe": "RPE005678",
+      "rtt": null,
+      "areaId": "2",
+      "adscripcionId": "4",
+      "puestoId": "5",
+      "tipoContrato": "confianza",
+      "rfc": "HERR750625JKL",
+      "curp": "HERR750625HDFRRN05",
+      "imss": "56789012345",
+      "isActive": true,
+      "createdAt": "2024-03-01T10:00:00.000Z",
+      "updatedAt": "2024-03-01T10:00:00.000Z",
+      "createdBy": "1"
+    }
+  ],
+  "documents": [
+    {
+      "id": "1",
+      "collaboratorId": "1",
+      "kind": "bateria",
+      "periodo": null,
+      "descripcion": "Batería de capacitación inicial",
+      "fileName": "bateria_capacitacion_RPE001234.pdf",
+      "fileUrl": "/uploads/documents/bateria_capacitacion_RPE001234.pdf",
+      "fileSize": 256000,
+      "fileType": "application/pdf",
+      "uploadedBy": "1",
+      "uploadedAt": "2024-01-15T12:00:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-01-15T12:00:00.000Z",
+      "updatedAt": "2024-01-15T12:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "collaboratorId": "1",
+      "kind": "historial",
+      "periodo": "2024-Q1",
+      "descripcion": "Historial de capacitación Q1 2024",
+      "fileName": "historial_2024_Q1_RPE001234.pdf",
+      "fileUrl": "/uploads/documents/historial_2024_Q1_RPE001234.pdf",
+      "fileSize": 180000,
+      "fileType": "application/pdf",
+      "uploadedBy": "1",
+      "uploadedAt": "2024-01-20T10:15:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-01-20T10:15:00.000Z",
+      "updatedAt": "2024-01-20T10:15:00.000Z"
+    },
+    {
+      "id": "3",
+      "collaboratorId": "1",
+      "kind": "perfil",
+      "periodo": null,
+      "descripcion": "Perfil de puesto actualizado",
+      "fileName": "perfil_puesto_RPE001234.pdf",
+      "fileUrl": "/uploads/documents/perfil_puesto_RPE001234.pdf",
+      "fileSize": 145000,
+      "fileType": "application/pdf",
+      "uploadedBy": "1",
+      "uploadedAt": "2024-01-25T14:30:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-01-25T14:30:00.000Z",
+      "updatedAt": "2024-01-25T14:30:00.000Z"
+    },
+    {
+      "id": "4",
+      "collaboratorId": "1",
+      "kind": "constancia",
+      "periodo": "2024",
+      "descripcion": "Constancia de capacitación en seguridad industrial",
+      "fileName": "constancia_seguridad_2024_RPE001234.pdf",
+      "fileUrl": "/uploads/documents/constancia_seguridad_2024_RPE001234.pdf",
+      "fileSize": 95000,
+      "fileType": "application/pdf",
+      "uploadedBy": "1",
+      "uploadedAt": "2024-02-01T09:00:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-02-01T09:00:00.000Z",
+      "updatedAt": "2024-02-01T09:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "collaboratorId": "2",
+      "kind": "bateria",
+      "periodo": null,
+      "descripcion": "Batería de capacitación",
+      "fileName": "bateria_capacitacion_RPE002345.pdf",
+      "fileUrl": "/uploads/documents/bateria_capacitacion_RPE002345.pdf",
+      "fileSize": 268000,
+      "fileType": "application/pdf",
+      "uploadedBy": "2",
+      "uploadedAt": "2024-01-18T11:30:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-01-18T11:30:00.000Z",
+      "updatedAt": "2024-01-18T11:30:00.000Z"
+    },
+    {
+      "id": "6",
+      "collaboratorId": "2",
+      "kind": "historial",
+      "periodo": "2024-Q1",
+      "descripcion": "Kárdex de capacitación Q1 2024",
+      "fileName": "historial_2024_Q1_RPE002345.pdf",
+      "fileUrl": "/uploads/documents/historial_2024_Q1_RPE002345.pdf",
+      "fileSize": 195000,
+      "fileType": "application/pdf",
+      "uploadedBy": "2",
+      "uploadedAt": "2024-01-22T15:45:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-01-22T15:45:00.000Z",
+      "updatedAt": "2024-01-22T15:45:00.000Z"
+    },
+    {
+      "id": "7",
+      "collaboratorId": "3",
+      "kind": "bateria",
+      "periodo": null,
+      "descripcion": "Batería de capacitación",
+      "fileName": "bateria_capacitacion_RPE003456.pdf",
+      "fileUrl": "/uploads/documents/bateria_capacitacion_RPE003456.pdf",
+      "fileSize": 245000,
+      "fileType": "application/pdf",
+      "uploadedBy": "2",
+      "uploadedAt": "2024-02-08T10:00:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-02-08T10:00:00.000Z",
+      "updatedAt": "2024-02-08T10:00:00.000Z"
+    },
+    {
+      "id": "8",
+      "collaboratorId": "4",
+      "kind": "otro",
+      "periodo": null,
+      "descripcion": "Copia de identificación oficial",
+      "fileName": "identificacion_RPE004567.pdf",
+      "fileUrl": "/uploads/documents/identificacion_RPE004567.pdf",
+      "fileSize": 125000,
+      "fileType": "application/pdf",
+      "uploadedBy": "2",
+      "uploadedAt": "2024-02-12T13:20:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-02-12T13:20:00.000Z",
+      "updatedAt": "2024-02-12T13:20:00.000Z"
+    }
+  ],
+  "areas": [
+    {
+      "id": "1",
+      "nombre": "Generación",
+      "descripcion": "Área responsable de la generación de energía eléctrica",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "nombre": "Transmisión",
+      "descripcion": "Área responsable de la transmisión de energía eléctrica",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "nombre": "Distribución",
+      "descripcion": "Área responsable de la distribución de energía eléctrica",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "nombre": "Comercialización",
+      "descripcion": "Área responsable de la comercialización de energía",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "nombre": "Administración",
+      "descripcion": "Área administrativa y de servicios",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "adscripciones": [
+    {
+      "id": "1",
+      "nombre": "Central Hidroeléctrica Manuel Moreno Torres",
+      "areaId": "1",
+      "descripcion": "Central hidroeléctrica principal",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "nombre": "Subdirección de Recursos Humanos",
+      "areaId": "5",
+      "descripcion": "Subdirección de RRHH",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "nombre": "Gerencia Regional Centro",
+      "areaId": "2",
+      "descripcion": "Gerencia regional de transmisión",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "nombre": "Dirección de Operación Comercial",
+      "areaId": "4",
+      "descripcion": "Dirección de operación comercial",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "nombre": "Zona de Distribución Norte",
+      "areaId": "3",
+      "descripcion": "Zona de distribución norte",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "puestos": [
+    {
+      "id": "1",
+      "nombre": "Técnico en Mantenimiento",
+      "descripcion": "Técnico especializado en mantenimiento de equipos",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "nombre": "Analista Financiero",
+      "descripcion": "Analista en área financiera",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "nombre": "Ingeniero de Sistemas",
+      "descripcion": "Ingeniero en sistemas eléctricos",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "nombre": "Coordinador de Proyectos",
+      "descripcion": "Coordinador de proyectos operativos",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "nombre": "Gerente de Área",
+      "descripcion": "Gerente de área operativa",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "documentTypes": [
+    {
+      "id": "1",
+      "nombre": "Identificación Oficial",
+      "kind": "otro",
+      "descripcion": "INE, Pasaporte u otra identificación oficial",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "nombre": "Comprobante de Domicilio",
+      "kind": "otro",
+      "descripcion": "Comprobante de domicilio reciente",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "nombre": "Título Profesional",
+      "kind": "otro",
+      "descripcion": "Título profesional o cédula",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "nombre": "Carta de Antecedentes No Penales",
+      "kind": "otro",
+      "descripcion": "Carta de antecedentes no penales",
+      "isActive": true,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "updatedAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "1",
+      "userId": "1",
+      "action": "create",
+      "entity": "collaborator",
+      "entityId": "1",
+      "metadata": {
+        "nombre": "Juan Carlos Pérez García",
+        "rpe": "RPE001234"
+      },
+      "createdAt": "2024-01-10T08:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "action": "upload",
+      "entity": "document",
+      "entityId": "1",
+      "metadata": {
+        "fileName": "bateria_capacitacion_RPE001234.pdf",
+        "kind": "bateria"
+      },
+      "createdAt": "2024-01-15T12:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "userId": "2",
+      "action": "create",
+      "entity": "collaborator",
+      "entityId": "2",
+      "metadata": {
+        "nombre": "María Elena González López",
+        "rpe": "RPE002345"
+      },
+      "createdAt": "2024-01-12T10:30:00.000Z"
+    }
+  ],
+  "minutes": [
+    {
+      "id": "1",
+      "titulo": "Minuta de Reunión de Seguridad - Enero 2024",
+      "tipo": "reunion",
+      "descripcion": "Reunión mensual de seguridad para revisar protocolos y procedimientos",
+      "fecha": "2024-01-15",
+      "fileName": "minuta_reunion_1705276800000_minuta_seguridad_enero_2024.pdf",
+      "fileUrl": "/uploads/minutes/minuta_reunion_1705276800000_minuta_seguridad_enero_2024.pdf",
+      "fileSize": 245000,
+      "fileType": "application/pdf",
+      "uploadedBy": "1",
+      "uploadedAt": "2024-01-15T10:30:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-01-15T10:30:00.000Z",
+      "updatedAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "titulo": "Acuerdo de Junta Directiva - Q1 2024",
+      "tipo": "acuerdo",
+      "descripcion": "Acuerdos tomados en la junta directiva del primer trimestre",
+      "fecha": "2024-02-20",
+      "fileName": "minuta_acuerdo_1708444800000_acuerdo_junta_q1_2024.pdf",
+      "fileUrl": "/uploads/minutes/minuta_acuerdo_1708444800000_acuerdo_junta_q1_2024.pdf",
+      "fileSize": 312000,
+      "fileType": "application/pdf",
+      "uploadedBy": "1",
+      "uploadedAt": "2024-02-20T14:15:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-02-20T14:15:00.000Z",
+      "updatedAt": "2024-02-20T14:15:00.000Z"
+    },
+    {
+      "id": "3",
+      "titulo": "Memorándum de Capacitación - Marzo 2024",
+      "tipo": "memorandum",
+      "descripcion": "Memorándum sobre el programa de capacitación para el personal",
+      "fecha": "2024-03-10",
+      "fileName": "minuta_memorandum_1710028800000_memorandum_capacitacion_marzo.pdf",
+      "fileUrl": "/uploads/minutes/minuta_memorandum_1710028800000_memorandum_capacitacion_marzo.pdf",
+      "fileSize": 189000,
+      "fileType": "application/pdf",
+      "uploadedBy": "2",
+      "uploadedAt": "2024-03-10T09:00:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-03-10T09:00:00.000Z",
+      "updatedAt": "2024-03-10T09:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "titulo": "Acta de Junta de Trabajo - Abril 2024",
+      "tipo": "junta",
+      "descripcion": "Acta de la junta de trabajo mensual con puntos de acción y seguimiento",
+      "fecha": "2024-04-05",
+      "fileName": "minuta_junta_1712275200000_acta_junta_trabajo_abril.pdf",
+      "fileUrl": "/uploads/minutes/minuta_junta_1712275200000_acta_junta_trabajo_abril.pdf",
+      "fileSize": 278000,
+      "fileType": "application/pdf",
+      "uploadedBy": "1",
+      "uploadedAt": "2024-04-05T11:20:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-04-05T11:20:00.000Z",
+      "updatedAt": "2024-04-05T11:20:00.000Z"
+    },
+    {
+      "id": "5",
+      "titulo": "Documento de Políticas Internas",
+      "tipo": "otro",
+      "descripcion": "Actualización de políticas internas de la organización",
+      "fecha": "2024-05-12",
+      "fileName": "minuta_otro_1715472000000_politicas_internas.pdf",
+      "fileUrl": "/uploads/minutes/minuta_otro_1715472000000_politicas_internas.pdf",
+      "fileSize": 456000,
+      "fileType": "application/pdf",
+      "uploadedBy": "5",
+      "uploadedAt": "2024-05-12T16:45:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-05-12T16:45:00.000Z",
+      "updatedAt": "2024-05-12T16:45:00.000Z"
+    },
+    {
+      "id": "6",
+      "titulo": "Reunión de Coordinación - Mayo 2024",
+      "tipo": "reunion",
+      "descripcion": "Reunión de coordinación entre áreas para planificación del segundo semestre",
+      "fecha": "2024-05-25",
+      "fileName": "minuta_reunion_1716681600000_reunion_coordinacion_mayo.pdf",
+      "fileUrl": "/uploads/minutes/minuta_reunion_1716681600000_reunion_coordinacion_mayo.pdf",
+      "fileSize": 198000,
+      "fileType": "application/pdf",
+      "uploadedBy": "2",
+      "uploadedAt": "2024-05-25T13:30:00.000Z",
+      "isActive": true,
+      "createdAt": "2024-05-25T13:30:00.000Z",
+      "updatedAt": "2024-05-25T13:30:00.000Z"
+    }
+  ]
+}
